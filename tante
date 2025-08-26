@@ -1,0 +1,75 @@
+// C++ code
+//
+#include <Adafruit_LiquidCrystal.h>
+
+int seconds = 0;
+
+Adafruit_LiquidCrystal lcd_1(0);
+
+void setup()
+{
+  lcd_1.begin(16, 2);
+
+  delay(600); // Wait for 600 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("tantee..");
+  delay(2200); // Wait for 2200 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("sudah         ");
+  delay(600); // Wait for 600 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("terbiasa");
+  delay(700); // Wait for 700 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("terjadi    ");
+  delay(700); // Wait for 700 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("tante     ");
+  delay(1000); // Wait for 1000 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("teman    ");
+  delay(200); // Wait for 200 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("datang     ");
+  delay(400); // Wait for 400 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("ketika       ");
+  delay(400); // Wait for 400 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("lagi      ");
+  delay(400); // Wait for 400 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("butuh      ");
+  delay(500); // Wait for 500 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("saja       ");
+  delay(1400); // Wait for 1400 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("coba     ");
+  delay(400); // Wait for 400 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("kalau     ");
+  delay(400); // Wait for 400 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("lagi           ");
+  delay(400); // Wait for 400 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("susah          ");
+  delay(1000); // Wait for 1000 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("mereka         ");
+  delay(400); // Wait for 400 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("semua           ");
+  delay(600); // Wait for 600 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("menghilaAAaAangg        ");
+  delay(3000); // Wait for 3000 millisecond(s)
+  lcd_1.setCursor(0, 0);
+  lcd_1.print("TANTEE..                            ");
+}
+
+void loop()
+{
+  delay(10); // Delay a little bit to improve simulation performance
+}
